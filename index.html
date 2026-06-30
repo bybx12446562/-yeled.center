@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Yeled Center - Premium child development, creative after-school programs, expert therapies, and supportive parenting workshops.">
+    <title>Yeled Center | Premium Child Development & Family Hub</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons (CDN) for modern micro-icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Local Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header class="header">
+        <div class="header-container">
+            <a href="#" class="logo">
+                <span class="logo-accent">yeled</span>.center
+            </a>
+            
+            <nav class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#programs" class="nav-link">Programs</a>
+                <a href="#philosophy" class="nav-link">Our Philosophy</a>
+                <a href="#schedule" class="nav-link">Schedule</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            
+            <div class="header-actions">
+                <a href="#contact" class="btn btn-primary">Enroll Now</a>
+                <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation menu">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="badge">Nurturing Every Step</span>
+                <h1 class="hero-title">Where Every Child Finds Their <span class="highlight">Center</span></h1>
+                <p class="hero-description">
+                    Empowering children aged 0-8 to explore, grow, and thrive. We offer expert-led developmental programs, after-school creative spaces, specialized therapies, and supportive parenting networks.
+                </p>
+                <div class="hero-actions">
+                    <a href="#programs" class="btn btn-primary btn-large">Explore Programs</a>
+                    <a href="#contact" class="btn btn-secondary btn-large">Book a Private Tour</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">12+</span>
+                        <span class="stat-label">Programs</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">500+</span>
+                        <span class="stat-label">Happy Kids</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">15+</span>
+                        <span class="stat-label">Expert Staff</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image-wrapper">
+                <div class="image-card">
+                    <img src="assets/hero_playroom.jpg" alt="Premium and cozy children's playroom with developmental toys" class="hero-image">
+                    <div class="image-glass-badge">
+                        <i data-lucide="sparkles" class="icon-sparkle"></i>
+                        <span>Visit our space in Tel Aviv</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programs & Services Section -->
+    <section id="programs" class="programs-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="badge">Our Programs</span>
+                <h2 class="section-title">Designed for Growth and Joy</h2>
+                <p class="section-subtitle">Discover curriculum-driven groups and expert therapy programs tailored to your child's age group and developmental milestones.</p>
+            </div>
+            
+            <div class="programs-grid">
+                <!-- Program 1 -->
+                <div class="program-card">
+                    <div class="program-icon-wrapper p-orange">
+                        <i data-lucide="baby"></i>
+                    </div>
+                    <h3 class="program-name">Early Development</h3>
+                    <p class="program-age">Ages 0 - 3</p>
+                    <p class="program-desc">Sensory play, toddler socialization, and parent-infant bonding classes in a nurturing, safe environment.</p>
+                    <a href="#contact" class="program-link">Learn more <i data-lucide="arrow-right"></i></a>
+                </div>
+                
+                <!-- Program 2 -->
+                <div class="program-card">
+                    <div class="program-icon-wrapper p-green">
+                        <i data-lucide="palette"></i>
+                    </div>
+                    <h3 class="program-name">Creative After-School</h3>
+                    <p class="program-age">Ages 4 - 8</p>
+                    <p class="program-desc">Art, music exploration, STEM foundations, and collaborative problem-solving to stimulate curiosity.</p>
+                    <a href="#contact" class="program-link">Learn more <i data-lucide="arrow-right"></i></a>
+                </div>
+
+                <!-- Program 3 -->
+                <div class="program-card">
+                    <div class="program-icon-wrapper p-blue">
+                        <i data-lucide="brain-circuit"></i>
+                    </div>
+                    <h3 class="program-name">Pediatric Therapy</h3>
+                    <p class="program-age">Individualized</p>
+                    <p class="program-desc">Expert speech therapy, fine & gross motor development, and emotional regulation guidance.</p>
+                    <a href="#contact" class="program-link">Learn more <i data-lucide="arrow-right"></i></a>
+                </div>
+
+                <!-- Program 4 -->
+                <div class="program-card">
+                    <div class="program-icon-wrapper p-purple">
+                        <i data-lucide="users"></i>
+                    </div>
+                    <h3 class="program-name">Parenting Workshops</h3>
+                    <p class="program-age">For Families</p>
+                    <p class="program-desc">Weekly guidance sessions with certified psychologists covering sleep, behavior, and emotional growth.</p>
+                    <a href="#contact" class="program-link">Learn more <i data-lucide="arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Educational Philosophy Section -->
+    <section id="philosophy" class="philosophy-section">
+        <div class="container philosophy-container">
+            <div class="philosophy-image-wrapper">
+                <div class="philosophy-accent-bg"></div>
+                <div class="philosophy-stats-overlay">
+                    <i data-lucide="shield-check" class="overlay-icon"></i>
+                    <div>
+                        <h4>Fully Accredited</h4>
+                        <p>Certified therapists & preschool educators</p>
+                    </div>
+                </div>
+            </div>
+            <div class="philosophy-content">
+                <span class="badge">Why Yeled Center</span>
+                <h2 class="section-title">The Heart of Child-Centered Education</h2>
+                <p class="philosophy-text">
+                    We believe that a child’s development thrives when play, science, and family community intersect. Our approach builds confidence, resilience, and emotional intelligence from day one.
+                </p>
+                <ul class="philosophy-list">
+                    <li>
+                        <div class="list-icon"><i data-lucide="heart"></i></div>
+                        <div>
+                            <strong>Warm, Empathetic Care:</strong> Every child is recognized, valued, and nurtured based on their individual learning pace.
+                        </div>
+                    </li>
+                    <li>
+                        <div class="list-icon"><i data-lucide="sparkles"></i></div>
+                        <div>
+                            <strong>Evidence-Based Practices:</strong> Our playrooms, therapy equipment, and learning materials are selected based on pediatric research.
+                        </div>
+                    </li>
+                    <li>
+                        <div class="list-icon"><i data-lucide="smile"></i></div>
+                        <div>
+                            <strong>Family Integration:</strong> We don't just teach children; we partner with parents, offering workshops, detailed reports, and ongoing support.
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Schedule/Booking Section -->
+    <section id="schedule" class="schedule-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="badge">Weekly Classes</span>
+                <h2 class="section-title">Find the Perfect Time</h2>
+                <p class="section-subtitle">Filter through our popular ongoing sessions and secure your spot today.</p>
+            </div>
+
+            <!-- Custom Schedule Table Widget -->
+            <div class="schedule-widget">
+                <div class="schedule-tabs">
+                    <button class="tab-btn active" onclick="switchDay('morning')">Morning Sessions (Ages 0-3)</button>
+                    <button class="tab-btn" onclick="switchDay('afternoon')">Afternoon Classes (Ages 4-8)</button>
+                </div>
+                
+                <div class="schedule-content">
+                    <div class="schedule-table-wrapper">
+                        <table class="schedule-table">
+                            <thead>
+                                <tr>
+                                    <th>Time</th>
+                                    <th>Program</th>
+                                    <th>Age Group</th>
+                                    <th>Instructor</th>
+                                    <th>Status</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="session-row morning-session">
+                                    <td>09:00 - 10:15</td>
+                                    <td><strong>Sensory Explorers</strong></td>
+                                    <td>12 - 24 Months</td>
+                                    <td>Maya Cohen, OT</td>
+                                    <td><span class="status-badge status-open">3 Spots Left</span></td>
+                                    <td><a href="#contact" class="btn btn-sm btn-primary">Book</a></td>
+                                </tr>
+                                <tr class="session-row morning-session">
+                                    <td>10:30 - 11:30</td>
+                                    <td><strong>Baby Sign & Sing</strong></td>
+                                    <td>6 - 12 Months</td>
+                                    <td>Dr. Emily Stark</td>
+                                    <td><span class="status-badge status-open">5 Spots Left</span></td>
+                                    <td><a href="#contact" class="btn btn-sm btn-primary">Book</a></td>
+                                </tr>
+                                <tr class="session-row morning-session">
+                                    <td>11:45 - 13:00</td>
+                                    <td><strong>Toddler Gym & Social</strong></td>
+                                    <td>2 - 3 Years</td>
+                                    <td>Coach Leo</td>
+                                    <td><span class="status-badge status-full">Waitlist Only</span></td>
+                                    <td><a href="#contact" class="btn btn-sm btn-secondary">Join List</a></td>
+                                </tr>
+                                <!-- Afternoon Sessions -->
+                                <tr class="session-row afternoon-session hidden">
+                                    <td>16:00 - 17:00</td>
+                                    <td><strong>Little Sculptors & Painters</strong></td>
+                                    <td>4 - 6 Years</td>
+                                    <td>Roni Klein</td>
+                                    <td><span class="status-badge status-open">2 Spots Left</span></td>
+                                    <td><a href="#contact" class="btn btn-sm btn-primary">Book</a></td>
+                                </tr>
+                                <tr class="session-row afternoon-session hidden">
+                                    <td>17:15 - 18:15</td>
+                                    <td><strong>Robotics & Logic Games</strong></td>
+                                    <td>6 - 8 Years</td>
+                                    <td>Alex Levin</td>
+                                    <td><span class="status-badge status-open">4 Spots Left</span></td>
+                                    <td><a href="#contact" class="btn btn-sm btn-primary">Book</a></td>
+                                </tr>
+                                <tr class="session-row afternoon-session hidden">
+                                    <td>17:15 - 18:15</td>
+                                    <td><strong>Speech Therapy Social</strong></td>
+                                    <td>4 - 8 Years</td>
+                                    <td>Maya Cohen, SLP</td>
+                                    <td><span class="status-badge status-full">Full</span></td>
+                                    <td><a href="#contact" class="btn btn-sm btn-secondary">Join List</a></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Enrollment Section -->
+    <section id="contact" class="contact-section">
+        <div class="container contact-container">
+            <div class="contact-info-panel">
+                <span class="badge">Get in Touch</span>
+                <h2>Let's Start Your Child's Journey</h2>
+                <p>Have questions about registration, pricing, or therapy assessments? Reach out to us, and our counselor will guide you.</p>
+                
+                <div class="contact-methods">
+                    <div class="method-card">
+                        <i data-lucide="map-pin"></i>
+                        <div>
+                            <h5>Visit Us</h5>
+                            <p>123 Family Way, Tel Aviv, Israel</p>
+                        </div>
+                    </div>
+                    <div class="method-card">
+                        <i data-lucide="phone"></i>
+                        <div>
+                            <h5>Call Our Desk</h5>
+                            <p>+972 (0)3 555-YELED</p>
+                        </div>
+                    </div>
+                    <div class="method-card">
+                        <i data-lucide="mail"></i>
+                        <div>
+                            <h5>Email Address</h5>
+                            <p>hello@yeled.center</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="contact-form-panel">
+                <form class="contact-form" id="enrollForm" onsubmit="handleEnroll(event)">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="parentName">Parent's Name *</label>
+                            <input type="text" id="parentName" required placeholder="e.g., Sarah Cohen">
+                        </div>
+                        <div class="form-group">
+                            <label for="parentEmail">Email Address *</label>
+                            <input type="email" id="parentEmail" required placeholder="e.g., sarah@gmail.com">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="childAge">Child's Age / Months</label>
+                            <input type="text" id="childAge" placeholder="e.g., 2.5 years">
+                        </div>
+                        <div class="form-group">
+                            <label for="programSelect">Preferred Program</label>
+                            <select id="programSelect">
+                                <option value="early">Early Development (0-3)</option>
+                                <option value="afterschool">Creative After-School (4-8)</option>
+                                <option value="therapy">Pediatric Therapy</option>
+                                <option value="workshop">Parent Workshops</option>
+                                <option value="general">General Inquiry</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message / Specific Goals</label>
+                        <textarea id="message" rows="4" placeholder="Tell us about your child's interests or developmental needs..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">Submit Inquiry</button>
+                    <p class="form-status" id="formStatus"></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#" class="logo footer-logo">
+                    <span class="logo-accent">yeled</span>.center
+                </a>
+                <p class="footer-tagline">Nurturing bright minds, creative spirits, and confident parents.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+                    <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+                    <a href="#" aria-label="YouTube"><i data-lucide="youtube"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-nav">
+                <h5>Navigate</h5>
+                <a href="#home">Home</a>
+                <a href="#programs">Programs</a>
+                <a href="#philosophy">Philosophy</a>
+                <a href="#schedule">Schedule</a>
+            </div>
+            
+            <div class="footer-nav">
+                <h5>Legal</h5>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Sitemap</a>
+            </div>
+            
+            <div class="footer-newsletter">
+                <h5>Newsletter</h5>
+                <p>Get helpful parenting tips and program openings directly in your inbox.</p>
+                <div class="newsletter-form">
+                    <input type="email" placeholder="Your email address" aria-label="Newsletter email input">
+                    <button class="btn btn-primary" aria-label="Subscribe newsletter"><i data-lucide="arrow-right"></i></button>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Yeled Center. All rights reserved. | <a href="sitemap.xml">XML Sitemap</a></p>
+        </div>
+    </footer>
+
+    <!-- Scripting for interactions -->
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+
+        // Responsive Mobile Menu
+        const mobileToggle = document.getElementById('mobileToggle');
+        const navMenu = document.getElementById('navMenu');
+        mobileToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+            const icon = mobileToggle.querySelector('i');
+            if(navMenu.classList.contains('active')) {
+                icon.setAttribute('data-lucide', 'x');
+            } else {
+                icon.setAttribute('data-lucide', 'menu');
+            }
+            lucide.createIcons();
+        });
+
+        // Tab Switching for Classes Widget
+        function switchDay(timeframe) {
+            const tabs = document.querySelectorAll('.tab-btn');
+            tabs.forEach(tab => tab.classList.remove('active'));
+            
+            const clickedBtn = event.currentTarget;
+            clickedBtn.classList.add('active');
+
+            const morningRows = document.querySelectorAll('.morning-session');
+            const afternoonRows = document.querySelectorAll('.afternoon-session');
+
+            if (timeframe === 'morning') {
+                morningRows.forEach(row => row.classList.remove('hidden'));
+                afternoonRows.forEach(row => row.classList.add('hidden'));
+            } else {
+                morningRows.forEach(row => row.classList.add('hidden'));
+                afternoonRows.forEach(row => row.classList.remove('hidden'));
+            }
+        }
+
+        // Handle Inquiry Submission Form
+        function handleEnroll(e) {
+            e.preventDefault();
+            const status = document.getElementById('formStatus');
+            status.textContent = "Thank you! We've received your request and will contact you within 24 hours.";
+            status.style.color = "var(--primary-color)";
+            document.getElementById('enrollForm').reset();
+        }
+
+        // Active link on scroll
+        const sections = document.querySelectorAll('section');
+        const navLinks = document.querySelectorAll('.nav-link');
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (pageYOffset >= (sectionTop - 150)) {
+                    current = section.getAttribute('id');
+                }
+            });
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href').slice(1) === current) {
+                    link.classList.add('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
